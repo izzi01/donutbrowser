@@ -99,6 +99,13 @@ Have questions or want to contribute? The team would love to hear from you!
 	<tbody>
 		<tr>
             <td align="center">
+                <a href="https://github.com/bscx-phvy">
+                    <img src="https://avatars.githubusercontent.com/u/174995894?v=4" width="100;" alt="bscx-phvy"/>
+                    <br />
+                    <sub><b>bscx-phvy</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/zhom">
                     <img src="https://avatars.githubusercontent.com/u/2717306?v=4" width="100;" alt="zhom"/>
                     <br />
@@ -110,6 +117,13 @@ Have questions or want to contribute? The team would love to hear from you!
                     <img src="https://avatars.githubusercontent.com/u/81773493?v=4" width="100;" alt="HassiyYT"/>
                     <br />
                     <sub><b>Hassiy</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/izzi01">
+                    <img src="https://avatars.githubusercontent.com/u/219304338?v=4" width="100;" alt="izzi01"/>
+                    <br />
+                    <sub><b>izzi01</b></sub>
                 </a>
             </td>
             <td align="center">
